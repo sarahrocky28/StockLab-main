@@ -43,7 +43,7 @@ Se o usuário ou a senha estiverem errados, aparece a mensagem *"Usuário ou sen
 **Pré-condição:** estar logado no sistema.
 
 1. No menu lateral, clique em **Produtos**.
-2. Clique no botão **+ Novo produto**, no canto superior direito.
+2. Clique no botão **+ Novo produto**, no topo do catálogo, ao lado de **Exportar CSV**. Esse botão aparece somente na tela **Produtos**.
 3. Preencha os campos:
    - **Nome do produto** (ex.: Pen drive 64GB);
    - **Código (SKU)** (ex.: INF-109);
@@ -55,6 +55,8 @@ Se o usuário ou a senha estiverem errados, aparece a mensagem *"Usuário ou sen
 **Resultado visível:** aparece a mensagem *"Produto cadastrado."* e o produto passa a aparecer na tabela, com a situação "Disponível", "Estoque baixo" ou "Sem estoque", conforme a quantidade. Os números da Visão geral são atualizados.
 
 Se algum campo obrigatório estiver vazio, o próprio navegador mostra um aviso no campo que falta (ex.: "Preencha este campo") e nada é salvo.
+
+Se já existir um produto com o mesmo **código (SKU)**, aparece a mensagem *"Já existe um produto com este código (SKU)."* e o cadastro é barrado. A conferência não diferencia letras maiúsculas e minúsculas (`inf-101` e `INF-101` são o mesmo código) e vale também ao editar um produto. Se o código pertencer a um produto **desativado**, a mensagem avisa que ele está inativo e que basta reativá-lo na lista.
 
 ![Janela de novo produto preenchida](img/04-novo-produto.png)
 
@@ -106,6 +108,7 @@ Se a saída for maior do que o estoque disponível, aparece *"A quantidade solic
 | Os dados podem ser perdidos se o navegador for limpo? | **Sim.** Produtos, movimentações e configurações ficam salvos apenas no navegador usado. Limpar os dados do navegador, usar aba anônima ou outro computador começa do zero. |
 | Existe login real? | **Não.** É uma tela demonstrativa de login, sem validação em servidor. Não use senhas reais. |
 | O que faz o botão "Restaurar dados"? | Apaga as alterações e volta aos produtos de demonstração. Use apenas se necessário. |
+| Posso cadastrar dois produtos com o mesmo código? | Não. O sistema barra o cadastro e avisa que o código (SKU) já existe, mesmo que o outro produto esteja desativado. |
 | Mudei o preço ao editar e ele não mudou. | Limitação conhecida desta versão: o preço não é atualizado na edição. |
 | A busca não encontrou o produto. | A busca diferencia maiúsculas de minúsculas. Digite como está no cadastro (ex.: "Mouse", e não "mouse"). |
 | Onde comunicar um problema? | Criar um cartão no [quadro do Trello do projeto](https://trello.com/b/YIKjGzUQ/stock-lab-luiz), descrevendo o que aconteceu, em qual tela e a mensagem exibida. |

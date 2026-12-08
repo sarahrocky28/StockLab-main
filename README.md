@@ -35,6 +35,7 @@ Sistema web simples para controle de estoque de um pequeno comércio: cadastro d
 - Uma saída não pode ser maior do que o estoque disponível.
 - A saída desconta a quantidade do estoque; a entrada soma.
 - Produto inativo não aparece em "Estoque em atenção" e não pode receber movimentações.
+- Não é permitido cadastrar dois produtos com o mesmo código (SKU), nem trocar o SKU de um produto para um que já existe.
 - O painel só abre com uma sessão de login ativa.
 
 **Fora do escopo ou pendente:** veja [Limitações conhecidas](#limitações-conhecidas) e o [CHANGELOG](CHANGELOG.md).

@@ -3,7 +3,7 @@
 Todas as mudanças relevantes do StockLab são registradas aqui.
 Formato inspirado no [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/).
 
-## [1.5.0] — em desenvolvimento (entrega parcial) — 26/11/2026 a 03/12/2026
+## [1.5.0] — em desenvolvimento (entrega parcial) — 26/11/2026 a 07/12/2026
 
 ### Adicionado
 - Tela de login **demonstrativa** em arquivos próprios (`login.html`, `login.css`, `login.js`), com botão para mostrar a senha e mensagens de erro. Não há autenticação real.
@@ -15,6 +15,7 @@ Formato inspirado no [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/)
 - Arquivos de configuração `.env`, `.env.example`, `env.js`, `.gitignore` e servidor local `server.js`.
 - Documentação: `README.md`, `docs/ARQUITETURA.md`, `docs/MANUAL_USUARIO.md` e este `CHANGELOG.md`, com capturas reais em `docs/img/`.
 - Arquivo `.env.example`, modelo do `.env` para quem baixa o projeto.
+- Verificação de **SKU repetido** ao cadastrar e ao editar produtos: o sistema barra o cadastro e mostra um aviso (`saveProduct`, em `app.js`). Se o SKU for de um produto inativo, a mensagem avisa.
 
 ### Alterado
 - O botão **Excluir** da tabela de produtos virou **Desativar**: o produto fica "Inativo" em vez de ser apagado.
@@ -22,11 +23,12 @@ Formato inspirado no [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/)
 - O limite de "Estoque baixo" deixou de ser fixo (5) e passou a ser definido em Configurações.
 - Versão exibida no sistema atualizada de 1.4 para 1.5.
 - O `server.js` passou a bloquear qualquer arquivo ou pasta oculta (como `.env` e `.git`).
+- O botão **Novo produto** saiu do cabeçalho e passou a aparecer apenas na tela **Produtos**, ao lado de **Exportar CSV** (`index.html`).
 
 ### Corrigido
 - O arquivo `gitignore` foi renomeado para `.gitignore` (sem o ponto, o Git não ignorava o `.env`), e o `.env` foi retirado do repositório.
 - Registrar uma **saída** agora desconta a quantidade do estoque (antes só ficava no histórico).
-- O card **Valor em estoque** agora multiplica o preço pela quantidade de cada produto (antes somava só o preço unitário: R$ 4.383,10 → R$ 25.072,00 com os dados de demonstração).
+- O card **Valor em estoque** agora multiplica o preço pela quantidade de cada produto (antes somava só o preço unitário: R$ 4.382,10 → R$ 25.072,00 com os dados de demonstração).
 
 ### Pendente
 - Ao editar um produto, o novo **preço** não é salvo (`saveProduct`, em `app.js`). Pode ser demanda de outra equipe; combinar antes de corrigir.
@@ -49,6 +51,8 @@ Quadro: [https://trello.com/b/YIKjGzUQ/stock-lab-luiz](https://trello.com/b/YIKj
 | [STOCK-___] | Tela de Configurações | [`2c71b4e`](https://github.com/Carlos27spec/StockLab/commit/2c71b4e), [`2025483`](https://github.com/Carlos27spec/StockLab/commit/2025483) | 01/12/2026 | `index.html`, `styles.css`, `app.js` | Concluído |
 | [STOCK-___] | Configuração por `.env` e servidor local | [`2025483`](https://github.com/Carlos27spec/StockLab/commit/2025483) | 01/12/2026 | `.env`, `env.js`, `server.js`, `login.js`, `app.js` | Concluído |
 | [STOCK-___] | Documentação da Aula 6 e correção do `.gitignore` | commit desta entrega | 03/12/2026 | `README.md`, `CHANGELOG.md`, `docs/`, `.gitignore`, `.env.example` | Concluído |
+| [STOCK-___] | Impedir cadastro de SKU repetido | [PREENCHER] | 07/12/2026 | `app.js` | Concluído |
+| [STOCK-___] | Mover o botão Novo produto para a tela Produtos | [PREENCHER] | 07/12/2026 | `index.html` | Concluído |
 | [STOCK-___] | Preço não é salvo ao editar produto | — | — | `app.js` | Pendente |
 
 ## [1.4] — versão original
