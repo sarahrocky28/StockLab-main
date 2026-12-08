@@ -26,7 +26,7 @@
     <div class="page">
       <header class="topbar"><div class="breadcrumbs">Workspace <span>/</span> <strong id="crumb">Visão geral</strong></div><div class="top-right"><span class="pill demo">● Demonstração</span><span class="user-name" id="user-name"></span><span class="avatar" id="avatar">SL</span><button type="button" class="button ghost compact" id="logout-btn">Sair</button></div></header>
       <main class="main">
-        <section class="hero"><div><div class="eyebrow">SISTEMA DE GESTÃO · VERSÃO 1.5</div><h1 id="page-title">Visão geral do estoque</h1><p id="page-description">Acompanhe os produtos, o saldo disponível e as últimas movimentações.</p></div><div class="hero-actions"><button class="button ghost" id="reset-btn" title="Voltar aos dados iniciais">↻ Restaurar dados</button><button class="button primary" id="add-btn">＋ Novo produto</button></div></section>
+        <section class="hero"><div><div class="eyebrow">SISTEMA DE GESTÃO · VERSÃO 1.5</div><h1 id="page-title">Visão geral do estoque</h1><p id="page-description">Acompanhe os produtos, o saldo disponível e as últimas movimentações.</p></div><div class="hero-actions"><button class="button ghost" id="reset-btn" title="Voltar aos dados iniciais">↻ Restaurar dados</button></div></section>
         <div id="toast" class="toast" role="status" aria-live="polite"></div>
         <section class="tab-content" id="tab-inicio">
           <div class="stat-grid">
@@ -39,7 +39,7 @@
           <div class="panel"><div class="panel-head"><div><h2>Últimas movimentações</h2><p>Atividades recentes registradas.</p></div><button class="text-button" data-open-tab="movimentacoes">Ver todas →</button></div><div id="recent-movements" class="movement-list"></div></div></div>
         </section>
         <section class="tab-content hidden" id="tab-produtos">
-          <div class="panel"><div class="panel-head spaced"><div><h2>Catálogo de produtos</h2><p>Gerencie os itens disponíveis.</p></div><button class="button ghost compact" id="export-btn">⇩ Exportar CSV</button></div>
+          <div class="panel"><div class="panel-head spaced"><div><h2>Catálogo de produtos</h2><p>Gerencie os itens disponíveis.</p></div><div style="display:flex;gap:10px;flex-wrap:wrap"><button class="button ghost compact" id="export-btn">⇩ Exportar CSV</button><button class="button primary compact" id="add-btn">＋ Novo produto</button></div></div>
           <div class="filters"><label class="searchbox"><span>⌕</span><input id="search-input" type="search" placeholder="Buscar produto ou código" aria-label="Buscar produto ou código"></label><select id="category-filter" aria-label="Filtrar categoria"><option value="">Todas as categorias</option><option value="Informática">Informática</option><option value="Escritório">Escritório</option><option value="Acessórios">Acessórios</option></select></div>
           <div class="table-wrap"><table><thead><tr><th>Produto</th><th>Categoria</th><th>Valor unitário</th><th>Em estoque</th><th>Situação</th><th>Ações</th></tr></thead><tbody id="product-table"></tbody></table></div>
           <div class="table-footer"><span id="table-summary"></span><span>StockLab • catálogo local</span></div></div>
